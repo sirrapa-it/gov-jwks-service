@@ -5,6 +5,37 @@ entries:
       category: Security
       licenses: Apache-2.0
     apiVersion: v2
+    appVersion: v0.0.7
+    created: "2026-12-14T10:36:37.989657974Z"
+    description: 'JWKS service for internal JWT issuance. Deploys the read-only server
+      (Deployment + HPA + Service) and the write-only rotator (monthly CronJob with
+      optional first-install bootstrap Job). RSA-4096 signing keys are stored in HashiCorp
+      Vault (KV v1). '
+    digest: 2cc775f28960f2244ce6518d661447fbc6493d5ed8c87a8009871b8121358592
+    home: https://github.com/sirrapa-it/gov-jwks-service
+    keywords:
+    - jwks
+    - jwt
+    - rsa
+    - vault
+    - oidc
+    - nis2
+    - bio
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - name: sirrapa
+      url: https://github.com/sirrapa-it
+    name: gov-jwks-service
+    sources:
+    - https://github.com/sirrapa-it/gov-jwks-service
+    type: application
+    urls:
+    - https://github.com/sirrapa-it/gov-jwks-service/releases/download/gov-jwks-service-0.0.7/gov-jwks-service-0.0.7.tgz
+    version: 0.0.7
+  - annotations:
+      category: Security
+      licenses: Apache-2.0
+    apiVersion: v2
     appVersion: v0.0.6
     created: "2026-08-04T15:23:49.609454059Z"
     description: 'JWKS service for internal JWT issuance. Deploys the read-only server
@@ -94,4 +125,4 @@ entries:
     urls:
     - https://github.com/sirrapa-it/gov-jwks-service/releases/download/gov-jwks-service-0.0.4/gov-jwks-service-0.0.4.tgz
     version: 0.0.4
-generated: "2026-08-04T15:23:49.609468751Z"
+generated: "2026-12-14T10:36:37.989674635Z"
