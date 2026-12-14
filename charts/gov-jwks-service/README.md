@@ -215,19 +215,19 @@ The chart and the images are released in lockstep and always carry the **same ve
 
 | Field | Format | Example |
 |---|---|---|
-| `Chart.yaml` `version` | bare SemVer — Helm rejects a `v` prefix | `0.0.6` |
-| `Chart.yaml` `appVersion` | image tag, `v`-prefixed | `v0.0.6` |
-| Git tag / image tag | `v`-prefixed | `v0.0.6` |
+| `Chart.yaml` `version` | bare SemVer — Helm rejects a `v` prefix | `0.0.7` |
+| `Chart.yaml` `appVersion` | image tag, `v`-prefixed | `v0.0.7` |
+| Git tag / image tag | `v`-prefixed | `v0.0.7` |
 
 Pin both images explicitly when you do not want the `appVersion` default:
 
 ```yaml
 server:
   image:
-    tag: "v0.0.6"
+    tag: "v0.0.7"
 rotator:
   image:
-    tag: "v0.0.6"
+    tag: "v0.0.7"
 ```
 
 ## Uninstalling
