@@ -325,7 +325,7 @@ These events are intended to be ingested into your SIEM. The CronJob keeps the l
 |---|---|
 | HashiCorp Vault | 1.13+ (KV v1) |
 | Kubernetes | 1.27+ |
-| Go (build) | 1.26 |
+| Go (build) | 1.27 |
 | Server ↔ Rotator | Match major+minor; patches independent |
 
 Pre-1.0 — any release may contain breaking changes. Consult the [GitHub release notes](https://github.com/sirrapa-it/gov-jwks-service/releases) before upgrading.

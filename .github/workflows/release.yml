@@ -10,7 +10,6 @@ permissions:
 
 env:
   REGISTRY: ghcr.io
-  GO_BUILD_IMAGE: golang:1.26-alpine
 
 jobs:
   images:
@@ -69,8 +68,6 @@ jobs:
           file: ${{ matrix.dockerfile }}
           platforms: linux/amd64
           push: true
-          build-args: |
-            GO_BUILD_IMAGE=${{ env.GO_BUILD_IMAGE }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha,scope=${{ matrix.name }}
