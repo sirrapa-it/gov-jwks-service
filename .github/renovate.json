@@ -51,11 +51,16 @@
       "groupName": "distroless-runtime"
     },
     {
+      "description": "Renovate disables indirect Go modules by default. Re-enable them without an update-type matcher: a disabled dep is never looked up, so a rule that needs the update type can never turn it back on.",
+      "matchManagers": ["gomod"],
+      "matchDepTypes": ["indirect"],
+      "enabled": true
+    },
+    {
       "description": "Transitive dependencies, covered by the 95% coverage gate. Safe to automerge on patch and minor.",
       "matchManagers": ["gomod"],
       "matchDepTypes": ["indirect"],
       "matchUpdateTypes": ["minor", "patch"],
-      "enabled": true,
       "automerge": true
     },
     {
