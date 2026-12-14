@@ -330,7 +330,7 @@ There is no shell in the image, so `kubectl exec` will fail. Use logs and `/metr
 |---|---|
 | HashiCorp Vault | 1.13+ (KV v1 has been stable far earlier; tested against 1.13–1.16) |
 | Kubernetes | 1.27+ |
-| Go (build) | 1.26 |
+| Go (build) | 1.27 |
 | Server ↔ Rotator | Match major+minor; patches independent |
 
 Pre-1.0 — any release may contain breaking changes. Consult the [GitHub release notes](https://github.com/sirrapa-it/gov-jwks-service/releases) before upgrading.
